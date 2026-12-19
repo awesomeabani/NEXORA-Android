@@ -1,0 +1,2 @@
+NEXORA Health diagnostic source project
+Open this directory in Android Studio with JDK 17 and Android SDK 35. Sync Gradle, then Build > Build APK(s). Minimum Android 8.0 (API 26). No Gradle wrapper included; use Android Studio or Gradle 8.9. The project has not been compiled or device tested. The app tests only the existing HTTPS /health/auth endpoint. No SMS permissions, OTP processing, forwarding, or message relay. Token is held in memory only. Language toggle clears the form. No extension files modified.
